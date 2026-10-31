@@ -66,7 +66,7 @@ To translate an addon, copy the .txt and change only the text after the `|`. Nev
 
 ## Old settings you can delete
 
-Older addons, and the xEdit script, still write some settings that Completionist no longer reads. They do no harm, and you can remove them:
+Older addons still write some settings that Completionist no longer reads. They do no harm, and you can remove them:
 
 - `axPlt`
 - `PageCount` (Completionist counts the `PageName` settings instead)

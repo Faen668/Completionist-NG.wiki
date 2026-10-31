@@ -23,7 +23,7 @@ Quests the game has marked complete, locations you've discovered, words you've l
 <details>
 <summary><b>Can I add a mod that has no patch?</b></summary>
 
-Yes. Patches are two plain text files, no coding needed. The [Dev Kit](Dev-Kit) shows you how, and an xEdit script writes a first draft for you.
+Yes. Patches are two plain text files, no coding needed. The [Dev Kit](Dev-Kit) shows you how, step by step.
 </details>
 
 <details>

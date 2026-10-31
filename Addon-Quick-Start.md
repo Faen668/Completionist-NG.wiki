@@ -4,8 +4,6 @@ This walks you through a small addon from start to finish: a page with a list of
 
 You'll need **xEdit** (SSEEdit) to look up FormIDs, and a text editor that can show tabs (Notepad++, VS Code, …).
 
-> **In a hurry?** The [xEdit script](#the-quickest-start-the-xedit-script) at the bottom of this page writes a first draft for you.
-
 ---
 
 ## Step 1: Make the two files
@@ -128,25 +126,6 @@ That's a working addon. From here you can:
 - count several versions of an item as one ([Variations](Addon-Reference#variations));
 - show or hide things depending on other mods ([Install conditions](Addon-Reference#install-conditions));
 - add a drop-down for questlines the player has to choose between ([The filter drop-down](Addon-Reference#the-filter-drop-down)).
-
----
-
-## The quickest start: the xEdit script
-
-Completionist Addons comes with an xEdit script, `Completionist_Output_Patch.pas`, that writes a first draft for you.
-
-1. Put the script in xEdit's `Edit Scripts` folder.
-2. In xEdit, select the records you want to track (or a whole plugin).
-3. Right-click → **Apply Script** → `Completionist_Output_Patch`.
-4. It writes `<PluginName>.ini` and `<PluginName>.txt` to `Completionist Patches\` in xEdit's folder.
-
-The script sorts records into weapons, armour, books, keys, map markers, quests and so on.
-Then go through the draft:
-
-- Remove anything that shouldn't be tracked.
-- Fill in the quest hint text. The script writes `Empty` for every quest.
-- Check each quest's `QuestType` and `CompletionType`. The script sets every quest to a side quest that completes the normal way.
-- Add display names, hints and variations where they help ([Settings for one entry](Addon-Reference#settings-for-one-entry)).
 
 
 ---
