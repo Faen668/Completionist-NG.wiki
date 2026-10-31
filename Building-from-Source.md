@@ -40,7 +40,7 @@ The plugin lands in `build/ALL/Release`: `Completionist.dll`, `Completionist.pdb
 
 Copy the DLL (and the PDB, for readable crash logs) into your Completionist install's `SKSE\Plugins` folder, then start the game. The game only loads SKSE plugins at start-up, so restart it after every build.
 
-The data files the plugin needs (translations, fonts, the Dev Kit) ship with the mod on [Nexus Mods](https://www.nexusmods.com/skyrimspecialedition/mods/46358), so install the mod first and put your DLL over its own.
+The data files the plugin needs (translations, fonts, exclusions) ship with the mod on [Nexus Mods](https://www.nexusmods.com/skyrimspecialedition/mods/46358), so install the mod first and put your DLL over its own.
 
 ## Using Completionist's data from another plugin
 

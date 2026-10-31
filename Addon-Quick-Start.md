@@ -10,7 +10,7 @@ You'll need **xEdit** (SSEEdit) to look up FormIDs, and a text editor that can s
 
 ## Step 1: Make the two files
 
-Copy `CompletionistAddon_Template.ini` and `CompletionistAddon_Template.txt` from the Dev Kit (or from [Addon Template](Addon-Template)) and give them the **same new name**, one no other addon will use:
+Copy `CompletionistAddon_Template.ini` and `CompletionistAddon_Template.txt` from the [Dev Kit zip](https://github.com/Faen668/Completionist-NG/raw/master/devkit/Completionist-Dev-Kit.zip) (or from [Addon Template](Addon-Template)) and give them the **same new name**, one no other addon will use:
 
 ```
 Faen_Bloodchill.ini

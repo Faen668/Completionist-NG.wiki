@@ -45,6 +45,7 @@ Every quest, collectable, location, shout and more, ticked off as you play and k
 ### 🛠️ For mod authors
 
 - [Dev Kit overview](Dev-Kit)
+- [⬇ Download the Dev Kit](https://github.com/Faen668/Completionist-NG/raw/master/devkit/Completionist-Dev-Kit.zip)
 - [Your First Addon](Addon-Quick-Start)
 - [Addon Reference](Addon-Reference)
 - [Cell Scanner Exclusions](Cell-Scanner-Exclusions)

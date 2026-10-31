@@ -5,6 +5,8 @@ Any mod's items, books, places, quests and more can get their own page in Comple
 <img src="https://raw.githubusercontent.com/wiki/Faen668/Completionist-NG/images/patch-page.jpg" alt="A patch page in the Completionist window" width="100%">
 <sub>An addon's page: its own tabs, Main/Side/Radiant quests, and a filter drop-down.</sub>
 
+> **[⬇ Download the Dev Kit (zip)](https://github.com/Faen668/Completionist-NG/raw/master/devkit/Completionist-Dev-Kit.zip)**: the full guide and a template to copy.
+
 ## Where to start
 
 | If you want to… | Read |
@@ -84,7 +86,7 @@ Full details: [Addon Types and Quests](Addon-Types-and-Quests).
 
 ## The Dev Kit files
 
-The Dev Kit ships in `Data\SKSE\Plugins\CompletionistData\Dev Kit\`:
+**[⬇ Download the Dev Kit (zip)](https://github.com/Faen668/Completionist-NG/raw/master/devkit/Completionist-Dev-Kit.zip)**, or browse it [on GitHub](https://github.com/Faen668/Completionist-NG/tree/master/devkit). It holds:
 
 | File | What it is |
 |---|---|

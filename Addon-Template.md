@@ -2,7 +2,7 @@
 
 A complete example addon with every setting and an example of each Type. Copy both files, give them the same new name, and delete what you don't need. [Your First Addon](Addon-Quick-Start) walks you through it.
 
-> **Tip:** Copy from the Dev Kit folder (`Data\SKSE\Plugins\CompletionistData\Dev Kit\`) rather than from this page if you can: copying from a web page can turn the TABs in the .txt file into spaces.
+> **Tip:** [Download the Dev Kit zip](https://github.com/Faen668/Completionist-NG/raw/master/devkit/Completionist-Dev-Kit.zip) rather than copying from this page if you can: copying from a web page can turn the TABs in the .txt file into spaces.
 
 ## CompletionistAddon_Template.ini
 
