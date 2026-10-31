@@ -530,7 +530,8 @@ Goes in `Data\SKSE\Plugins\CompletionistData\Translations\`. Each line is the ke
 - ============================================================================
 - This file holds the text the player sees for CompletionistAddon_Template.ini.
 - Give it the same name as your .ini, with .txt instead of .ini, and put it in
-- Data\SKSE\Plugins\CompletionistData\Translations-
+- Data\SKSE\Plugins\CompletionistData\Translations\
+-
 - EACH LINE IS:  the key, a TAB, a |, then the text.
 -   - The gap after the key must be a TAB, not spaces. Several TABs are fine.
 -   - The text runs from the | to the end of the line.
