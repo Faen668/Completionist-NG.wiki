@@ -1,0 +1,1 @@
+**Completionist NG** · [Nexus Mods](https://www.nexusmods.com/skyrimspecialedition/mods/46358) · [Source code](https://github.com/Faen668/Completionist-NG) · [Report a bug](https://github.com/Faen668/Completionist-NG/issues)
